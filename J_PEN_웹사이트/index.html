@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>J PEN | Premium Pen Collection</title>
+<style>
+:root{--bg:#080808;--panel:#111;--line:#292929;--muted:#aaa;--white:#f5f5f5}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--white);font-family:Arial,"Noto Sans KR",sans-serif}
+header{height:76px;padding:0 7%;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #202020;position:sticky;top:0;background:rgba(8,8,8,.94);z-index:5;backdrop-filter:blur(12px)}
+.logo{font-size:25px;font-weight:800;letter-spacing:3px}nav{display:flex;gap:30px}nav a{color:#ccc;text-decoration:none;font-size:12px;letter-spacing:1.5px}nav a:hover{color:white}
+.hero{min-height:670px;padding:70px 8%;display:grid;grid-template-columns:1fr 1.1fr;align-items:center;gap:30px;background:radial-gradient(ellipse at 72% 48%,#242424 0%,#101010 36%,#080808 72%)}
+.eyebrow{font-size:12px;letter-spacing:4px;color:#aaa}.hero h1{font-size:clamp(42px,5vw,68px);line-height:1.18;letter-spacing:-2px;margin:25px 0}.hero p{color:#aaa;line-height:1.9}.hero .cta{display:inline-block;margin-top:24px;padding:14px 25px;border:1px solid #777;color:white;text-decoration:none;font-size:12px;letter-spacing:2px}
+.hero-visual{display:flex;align-items:center;justify-content:center;min-height:490px;gap:0}.hero-visual img{width:31%;max-height:490px;object-fit:contain;filter:drop-shadow(0 15px 18px #000);transition:transform .3s}.hero-visual img:hover{transform:translateY(-8px)}
+section{padding:90px 8%}.section-head{text-align:center;margin-bottom:48px}.section-head small{color:#999;letter-spacing:4px}.section-head h2{font-size:34px;letter-spacing:2px;margin:14px 0}
+.products{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.product{background:linear-gradient(145deg,#151515,#0d0d0d);border:1px solid #252525;text-align:center;padding:32px 20px 28px}.product img{height:330px;max-width:100%;object-fit:contain;filter:drop-shadow(0 10px 14px #000)}.product h3{letter-spacing:2px;font-size:15px;margin:22px 0 8px}.product p{color:#999;font-size:13px;margin:0 0 12px}.price{font-size:18px;letter-spacing:1px}.tag{font-size:10px;color:#888;letter-spacing:2px;margin-top:9px}
+.about{background:#101010;text-align:center}.about p{max-width:700px;margin:20px auto;color:#aaa;line-height:2}
+.details{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.detail{padding:28px;border-top:1px solid #555;text-align:center}.detail h3{font-size:14px;letter-spacing:2px}.detail p{font-size:13px;color:#999;line-height:1.8}
+footer{border-top:1px solid #242424;padding:35px 8%;color:#777;font-size:12px;display:flex;justify-content:space-between;gap:20px}
+@media(max-width:760px){header{padding:0 5%;height:66px}nav{gap:13px}nav a{font-size:10px}.hero{grid-template-columns:1fr;padding:65px 7% 35px;text-align:center}.hero-visual{min-height:340px}.hero-visual img{max-height:330px}.products{grid-template-columns:1fr}.product img{height:300px}section{padding:65px 7%}.details{grid-template-columns:1fr}footer{flex-direction:column}}
+</style>
+</head>
+<body>
+<header><div class="logo">J PEN.</div><nav><a href="#products">PRODUCT</a><a href="#about">ABOUT</a><a href="#details">DETAIL</a></nav></header>
+<main>
+<div class="hero">
+ <div><div class="eyebrow">PREMIUM PEN COLLECTION</div><h1>정교함 끝에서<br>시작되는 디테일</h1><p>일상의 기록에 특별함을 더하는<br>J PEN의 프리미엄 펜 컬렉션</p><a class="cta" href="#products">COLLECTION 보기　→</a></div>
+ <div class="hero-visual"><img src="images/jpen-black.png" alt="J PEN 블랙"><img src="images/jpen-blue.png" alt="J PEN 블루"><img src="images/jpen-red.png" alt="J PEN 레드"></div>
+</div>
+<section id="products"><div class="section-head"><small>J PEN COLLECTION</small><h2>PRODUCT</h2></div>
+<div class="products">
+ <article class="product"><img src="images/jpen-black.png" alt="J PEN BLACK"><h3>J PEN BLACK</h3><p>클래식한 블랙 컬러</p><div class="price">₩39,000</div><div class="tag">CONCEPT PRODUCT</div></article>
+ <article class="product"><img src="images/jpen-blue.png" alt="J PEN BLUE"><h3>J PEN BLUE</h3><p>차분하고 세련된 블루 컬러</p><div class="price">₩39,000</div><div class="tag">CONCEPT PRODUCT</div></article>
+ <article class="product"><img src="images/jpen-red.png" alt="J PEN RED"><h3>J PEN RED</h3><p>선명하고 감각적인 레드 컬러</p><div class="price">₩39,000</div><div class="tag">CONCEPT PRODUCT</div></article>
+</div></section>
+<section class="about" id="about"><div class="section-head"><small>ABOUT J PEN</small><h2>기록을 위한 새로운 기준</h2></div><p>J PEN은 단순한 필기구를 넘어 매일의 생각과 아이디어를 담아내는 도구를 제안합니다. 깔끔한 디자인과 세 가지 컬러로 나만의 기록 스타일을 완성해 보세요.</p></section>
+<section id="details"><div class="section-head"><small>WHY J PEN</small><h2>DETAIL</h2></div><div class="details"><div class="detail"><h3>PREMIUM DESIGN</h3><p>간결한 형태와 세련된 컬러를 담은 디자인</p></div><div class="detail"><h3>THREE COLORS</h3><p>블랙, 블루, 레드 세 가지 컬러 구성</p></div><div class="detail"><h3>DAILY WRITING</h3><p>일상 속 다양한 기록에 어울리는 콘셉트</p></div></div></section>
+</main>
+<footer><span>© 2026 J PEN. ALL RIGHTS RESERVED.</span><span>본 사이트는 디자인 과제를 위한 가상 브랜드 웹사이트입니다. 실제 판매 및 결제는 진행되지 않습니다.</span></footer>
+</body></html>
